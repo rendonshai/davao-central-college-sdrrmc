@@ -1,0 +1,117 @@
+/* =========================
+   GLOBAL SETTINGS (FIXED)
+========================= */
+
+/* ❌ REMOVE FLEX FROM BODY */
+body {
+    background: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+}
+
+/* =========================
+   LOGIN PAGE ONLY
+========================= */
+.auth-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =========================
+   CARD DESIGN
+========================= */
+
+/* ❌ REMOVE FIXED WIDTH */
+.card {
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* ✅ ONLY SMALL CARD FOR LOGIN */
+.auth-card {
+    width: 360px;
+    padding: 30px;
+    background: #2CD18F;
+    color: white;
+    text-align: center;
+}
+
+/* =========================
+   LOGO
+========================= */
+.logo {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 10px auto;
+}
+
+/* =========================
+   HEADINGS
+========================= */
+h4, h5 {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* =========================
+   INPUT FIELDS
+========================= */
+input.form-control {
+    border-radius: 10px !important;
+    padding: 10px;
+}
+
+/* =========================
+   SELECT DROPDOWN
+========================= */
+.form-select {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn-primary {
+    background-color: #1fa76f;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background-color: #188f5e;
+}
+
+.btn-success,
+.btn-danger {
+    border-radius: 10px;
+}
+
+/* =========================
+   LINKS
+========================= */
+a {
+    text-decoration: none;
+}
+
+/* =========================
+   TEXT
+========================= */
+p {
+    font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 400px) {
+    .auth-card {
+        width: 90%;
+        padding: 20px;
+    }
+}

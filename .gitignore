@@ -1,0 +1,42 @@
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Composer
+vendor/
+composer.lock
+
+# Environment variables
+.env
+.env.local
+
+# Config files with credentials
+config/google.php
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+cache/
+
+# Node modules (if using npm)
+node_modules/
+package-lock.json
+
+# PHPMailer
+PHPMailer-master/
+
+# Bootstrap (if self-hosted)
+bootstrap-5.3.8-dist/
